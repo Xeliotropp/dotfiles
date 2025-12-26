@@ -1,5 +1,28 @@
+require("mason").setup({
+    ui = {
+      icons = {
+        package_installed = "✓",
+        package_pending = "➜",
+        package_uninstalled = "✗"
+      }
+    }
+})
+require("mason-lspconfig").setup {
+    ensure_installed = { 
+      "lua_ls",
+      "rust_analyzer",
+      "ts_ls",
+      "phpactor",
+      "html",
+      "clangd",
+      "eslint",
+    },
+}
+local lspconfig = require('lspconfig')
+local capabilities = require('cmp_nvim_lsp').default_capabilities()
 local cmp = require('cmp')
 local luasnip = require('luasnip')
+
 cmp.setup({
   snippet = {
     expand = function(args)

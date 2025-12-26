@@ -12,3 +12,11 @@ vim.opt.shiftwidth = 2
 vim.opt.expandtab = true
 vim.opt.hlsearch = false
 vim.opt.incsearch = true
+vim.opt.clipboard = "unnamedplus"
+
+vim.g.loaded_perl_provider = 0
+vim.opt.wrap = false
+vim.diagnostic.config({
+  underline = false,
+  signs = false,
+})
