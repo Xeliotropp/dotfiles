@@ -49,7 +49,9 @@ if [[ -d "$FNM_PATH" ]]; then
 fi
 
 export QT_QPA_PLATFORMTHEME=qt6ct
-export TERMINAL=/usr/bin/alacritty
+export TERMINAL="$(where alacritty)"
+export TerminalEmulator="$(which alacritty)"
+export EDITOR="$(where nvim)"
 
 # ----------------------------------------------------ALIASES-----------------------------------------------------------------
 alias yayf="yay -Slq | fzf --multi --preview 'yay -Si {1}' | xargs -ro yay -S"
@@ -57,13 +59,17 @@ alias cd="z"
 alias shutdown="shutdown -h now"
 alias ls="ls -lh --color=always --group-directories-first"
 alias mkdir="mkdir -p"
+alias sudo='doas'
 
 # -------------------------------------------------------PROMPT---------------------------------------------------------------
 
-PROMPT='%F{#fe640b}%d%F{reset} %F{#eed49f}~ '
-print -P "%F{#ed8796}[%*]%F{reset} Здравей, %F{#179299}%n%F{reset}@%F{#8aadf4}%m"
+PROMPT='%F{#f6c177}%d%F{reset} %F{#f6c177}~ '
+print -P "%F{#eb6f92}[%*]%F{reset} Здравей, %F{#31748f}%n%F{reset}@%F{#9ccfd8}%m"
 
 # -------------------------------------------------------SDKMAN---------------------------------------------------------------
+if [[ ! -e ~/.sdkman/bin ]]; then
+  curl -s "https://get.sdkman.io" | zsh
+fi
 export SDKMAN_DIR="$HOME/.sdkman"
 sdk() {
   unfunction sdk
@@ -73,3 +79,5 @@ sdk() {
 
 # -------------------------------------------------------PATHS----------------------------------------------------------------
 export PATH=/home/xeliotrop/.config/composer/vendor/bin:$PATH
+
+. "$HOME/.local/bin/env"

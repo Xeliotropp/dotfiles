@@ -13,4 +13,6 @@ configuration {
 
 //@theme "/usr/share/rofi/themes/gruvbox-dark-soft.rasi"
 
-@theme "/home/xeliotrop/.config/rofi/themes/catppuccin-lavrent-mocha.rasi"
+//@theme "/home/xeliotrop/.config/rofi/themes/catppuccin-lavrent-mocha.rasi"
+
+@theme "/home/xeliotrop/.config/rofi/themes/rose-pine.rasi"

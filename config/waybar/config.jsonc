@@ -1,42 +1,42 @@
 {
   "ipc" : true,
   "position" : "top",
-  "height" : 25,
+  "height" : 32,
   "spacing" : 5,
   "mode" : "dock", 
-  "margin" : "0px 0px 2px 0px",
+  "margin" : "0px",
   "reload_style_on_change" : true,
-  "modules-left": ["hyprland/workspaces"],
-  "modules-center": ["clock"],
+  "modules-left": [
+    "hyprland/workspaces",
+    "hyprland/window"
+  ],
   "modules-right": [
     "hyprland/language",
-    "network",
-    "pulseaudio",
     "battery",
     "tray",
-    "custom/power-menu",
+    "clock"
   ],
   "tray": {
     "icon-size": 16,
     "spacing": 10,
   },
   "clock": {
-    "format": "<span foreground='#f5c2e7'> </span>{:%a %d,  %H:%M}",
+    "format": "<span> {0:%a %d},  {0:%R}</span>",
     "tooltip-format": "<big>{:%Y %B}</big>\n<tt><big>{calendar}</big></tt>",
     "calendar": {
             "mode": "month",
             "on-scroll": 1,
             "format": {
-                "months": "<span color='#cba6f7'><b>{}</b></span>",
-                "days": "<span color='#cdd6f4'>{}</span>",
-                "weeks": "<span color='#45475a'><b>W{}</b></span>",
-                "weekdays": "<span color='#a6e3a1'><b>{}</b></span>",
-                "today": "<span color='#f38ba8'><b>{}</b></span>"
+                "months":"<span><b>{}</b></span>",
+                "days":"<span>{}</span>",
+                "weeks":"<span><b>W{}</b></span>",
+                "weekdays":"<span><b>{}</b></span>",
+                "today":"<span><b>{}</b></span>"
             }
         },
   },
   "hyprland/language": {
-    "format": "<span foreground='#cba6f7'>󰌌</span> {short}",
+    "format": "󰌌 {short}",
     "tooltip-format": "{long}",
   },
   "battery": {
@@ -44,20 +44,20 @@
       "warning": 30,
       "critical": 15,
     },
-    "format": "<span size='13000' foreground='#a6e3a1'>{icon} </span> {capacity}%",
-    "format-warning": "<span size='13000' foreground='#B1E3AD'>{icon} </span> {capacity}%",
-    "format-critical": "<span size='13000' foreground='#E38C8F'>{icon} </span> {capacity}%",
-    "format-charging": "<span size='13000' foreground='#B1E3AD'> </span>{capacity}%",
-    "format-plugged": "<span size='13000' foreground='#B1E3AD'> </span>{capacity}%",
-    "format-alt": "<span size='13000' foreground='#B1E3AD'>{icon} </span> {time}",
-    "format-full": "<span size='13000' foreground='#B1E3AD'> </span>{capacity}%",
+    "format": "<span size='13000'>{icon} </span> {capacity}%",
+    "format-warning": "<span size='13000'>{icon} </span> {capacity}%",
+    "format-critical": "<span size='13000'>{icon} </span> {capacity}%",
+    "format-charging": "<span size='13000'> </span>{capacity}%",
+    "format-plugged": "<span size='13000'> </span>{capacity}%",
+    "format-alt": "<span size='13000'>{icon} </span> {time}",
+    "format-full": "<span size='13000'> </span>{capacity}%",
     "format-icons": ["", "", "", "", ""],
     "tooltip-format": "{time}",
   },
   "network": {
-      "format-wifi": "<span size='13000' foreground='#f5e0dc'> </span>",
-      "format-ethernet": "<span size='13000' foreground='#f5e0dc'> 󰤭  </span>",
-      "format-disconnected": "<span size='13000' foreground='#f5e0dc'> 󰤭  </span>",
+      "format-wifi": "<span size='13000'> </span>",
+      "format-ethernet": "<span size='13000'> 󰤭  </span>",
+      "format-disconnected": "<span size='13000'> 󰤭  </span>",
       "tooltip-format-wifi": "Signal Strength: {signalStrength}%",
       "tooltip-format-ethernet": "Connected via Ethernet",
       "tooltip-format-disconnected": "Disconnected",
@@ -68,16 +68,35 @@
   },
   "hyprland/workspaces": {
         "format": " {icon} ",
-        "format-icons":{
-            "default" : "󰧞",
-            "active" : "",
-            "empty" : ""
+        // "format-icons":{
+        //     "default" : "󰧞",
+        //     "active" : "",
+        //     "empty" : ""
+        // },
+        "format-icons": {
+          "1": "I",
+          "2": "II",
+          "3": "III",
+          "4": "IV",
+          "5": "V",
+          "6": "VI",
+          "7": "VII",
+          "8": "VIII",
+          "9": "IX",
         },
-        "persistent-workspaces" : {"*": 9}
+        
+        "persistent-workspaces" : {"*": 5}
     },
     "custom/power-menu" : {
       "format" : " ⏻ ",
-      "on-click" : "tschuss",
+      "on-click" : "wlogout",
       "tooltip-format" : "Power Menu",
+    },
+    "hyprland/window": {
+      "format": "{title}",
+      "rewrite": {
+          "^.*Mozilla Firefox.*$": "Firefox",
+          "^.*Thunar.*$" : "Thunar",
+      },
     },
 }

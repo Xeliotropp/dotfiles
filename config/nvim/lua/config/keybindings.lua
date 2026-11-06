@@ -1,5 +1,8 @@
 -- Go to definition
-vim.keymap.set("n", "gd", vim.lsp.buf.definition)
+
+vim.keymap.set("n", "gD", "<cmd>lua vim.lsp.buf.declaration()<CR>", { noremap = true, silent = true })
+vim.keymap.set("n", "gd", "<cmd>lua vim.lsp.buf.definition()<CR>", { noremap = true, silent = true })
+
 -- Show hover documentation
 vim.keymap.set("n", "K", vim.lsp.buf.hover)
 -- Rename symbol

@@ -1,0 +1,12 @@
+font-family = "Iosevka NFM"
+font-size = 12.5
+theme = dark:Rose Pine,light:Rose Pine Dawn
+background-opacity = 1.0
+background-blur = true
+window-decoration = auto
+window-theme = auto
+
+# other options - auto or always
+window-show-tab-bar = never
+desktop-notifications = false
+progress-style = true

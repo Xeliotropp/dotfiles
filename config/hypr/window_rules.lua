@@ -5,13 +5,13 @@ hl.config({
             size = 3,
             passes = 2,
         },
-        rounding=8,
+        rounding=0,
     },
     animations = {
         enabled = true,
-        hl.curve("overshoot", { type = "bezier", points = { {0.3, 0.5}, {0.1, 1.1} } }),
-        hl.animation({ leaf = "windows", enabled = true, speed = 3, bezier = "overshoot", style = "slide" }),
-        hl.animation({ leaf = "workspaces", enabled = true, speed = 3, bezier = "overshoot" }),
+        hl.curve("overshoot", { type = "bezier", points = { {0.05, 0.5}, {0.1, 1.1} } }),
+        hl.animation({ leaf = "windows", enabled = true, speed = 1, bezier = "overshoot", style = "popin" }),
+        hl.animation({ leaf = "workspaces", enabled = true, speed = 1, bezier = "overshoot" }),
     }
 })
 
@@ -25,7 +25,7 @@ hl.window_rule({
 
 hl.window_rule({
     name = "browser-ws2",
-    match = { class = "^(firefox)$"},
+    match = { class = "^(org\\.mozilla\\.firefox|firefox)$"},
     workspace = "2"
 })
 
@@ -56,7 +56,7 @@ hl.window_rule({
 
 hl.window_rule({
     name = "firefox-pinned-pip-mode",
-    match = {class="firefox", title = "Picture-in-Picture"},
+    match = {class="org\\.mozilla\\.firefox|firefox", title = "Picture-in-Picture"},
     float = true,
     pin = true,
     max_size = {952, 542}
@@ -69,3 +69,6 @@ hl.window_rule({
     move = {"415", "240"},
     size = {1050, 640}
 })
+
+hl.window_rule({ match = { float = false, workspace = "w[tv1]s[false]" }, border_size = 0 })
+hl.window_rule({ match = { float = false, workspace = "f[1]s[false]" },   border_size = 0 })
