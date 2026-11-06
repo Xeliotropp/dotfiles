@@ -1,0 +1,11 @@
+[Unit]
+Description=Unblock rfkill
+PartOf=hyprland-session.target
+After=hyprland-session.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/rfkill unblock all
+
+[Install]
+WantedBy=hyprland-session.target

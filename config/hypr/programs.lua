@@ -1,5 +1,5 @@
-terminal       = "kitty"
-terminal_float = "kitty"
+terminal       = "ghostty"
+terminal_float = "ghostty"
 fileManager    = "thunar"
 menu           = "rofi -show drun -dpi 1"
 browser        = "firefox"

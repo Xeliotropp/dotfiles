@@ -1,0 +1,26 @@
+@define-color rosewater #ebbcba; /* rose */
+@define-color flamingo #ebbcba;  /* rose */
+@define-color pink #eb6f92;      /* love */
+@define-color mauve #c4a7e7;     /* iris */
+@define-color red #eb6f92;       /* love */
+@define-color maroon #eb6f92;    /* love */
+@define-color peach #f6c177;     /* gold */
+@define-color yellow #f6c177;    /* gold */
+@define-color green #31748f;     /* pine */
+@define-color teal #9ccfd8;      /* foam */
+@define-color sky #9ccfd8;       /* foam */
+@define-color sapphire #31748f;  /* pine */
+@define-color blue #31748f;      /* pine */
+@define-color lavender #c4a7e7;  /* iris */
+@define-color text #e0def4;      /* text */
+@define-color subtext1 #908caa;  /* subtle */
+@define-color subtext0 #908caa;  /* subtle */
+@define-color overlay2 #908caa;  /* subtle */
+@define-color overlay1 #6e6a86;  /* muted */
+@define-color overlay0 #6e6a86;  /* muted */
+@define-color surface2 #524f67;  /* highlight high */
+@define-color surface1 #403d52;  /* highlight med */
+@define-color surface0 #26233a;  /* overlay */
+@define-color base #191724;      /* base */
+@define-color mantle #191724;    /* base */
+@define-color crust #191724;     /* base */

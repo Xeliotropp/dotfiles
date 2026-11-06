@@ -1,6 +1,8 @@
 font_size 12.0
 
-cursor_shape block
+cursor_shape underline
+cursor_beam_thickness 1.5
+cursor_blink_interval 0
 
 cursor_shape_unfocused hollow
 
@@ -8,7 +10,7 @@ scrollback_lines 10000
 
 enable_audio_bell no
 
-background_opacity 0.8
+background_opacity 1.0
 
 background_blur 1
 
@@ -17,7 +19,7 @@ linux_display_server auto
 wayland_enable_ime yes
 
 # BEGIN_KITTY_FONTS
-font_family      family="JetBrainsMono Nerd Font"
+font_family      family='Source Code Pro' postscript_name=SourceCodePro-Regular
 bold_font        auto
 italic_font      auto
 bold_italic_font auto
@@ -28,6 +30,6 @@ clipboard_control write-clipboard write-primary read-clipboard read-primary
 
 
 # BEGIN_KITTY_THEME
-# Gruvbox Material Dark Hard
+# Rosé Pine
 include current-theme.conf
 # END_KITTY_THEME

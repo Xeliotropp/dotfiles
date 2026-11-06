@@ -15,18 +15,19 @@ hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("~/.config/dunst/volume_brightn
 
 -- Apps
 hl.bind(main_mod .. " + Return", hl.dsp.exec_cmd(terminal), { locked = true, repeating = true })
-hl.bind(main_mod .. "+ SHIFT + Return", hl.dsp.exec_cmd("alacritty --class=terminal-float"))
+hl.bind(main_mod .. "+ SHIFT + Return", hl.dsp.exec_cmd("ghostty --class=terminal-float"))
 hl.bind(main_mod .. " + E",         hl.dsp.exec_cmd(fileManager))
 hl.bind(main_mod .. " + B",         hl.dsp.exec_cmd(browser))
 hl.bind(main_mod .. " + O",         hl.dsp.exec_cmd(notes))
 
 -- Window management
 hl.bind(main_mod .. " + Q",         hl.dsp.window.close(),{ locked = true, repeating = true })
-hl.bind("CTRL + ALT + Delete",      hl.dsp.exit())
+hl.bind("CTRL + ALT + Delete",      hl.dsp.exec_cmd("wlogout"))
 hl.bind(main_mod .. " + SHIFT + F", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(main_mod .. " + Up",        hl.dsp.window.float({ action = "toggle" }))
+hl.bind(main_mod .. " + Down",      hl.dsp.window.float({ action = "toggle" }))
 hl.bind(main_mod .. " + F",         hl.dsp.window.fullscreen({ action = "toggle" }))
-hl.bind(main_mod .. " + SHIFT + P",         hl.dsp.window.pseudo())
-hl.bind(main_mod .. " + W",         hl.dsp.group.toggle())
+hl.bind(main_mod .. " + SHIFT + P", hl.dsp.window.pseudo())
 
 hl.bind(main_mod .. " +  P", function ()
     
@@ -42,11 +43,12 @@ end)
 
 -- Launcher / tools
 hl.bind(main_mod .. " + Space",       hl.dsp.exec_cmd(menu))
-hl.bind("CTRL + SHIFT + Escape",     hl.dsp.exec_cmd("kitty btop"))
+hl.bind("CTRL + SHIFT + Escape",     hl.dsp.exec_cmd("ghostty btop"))
 hl.bind(main_mod .. " + SHIFT + W",   hl.dsp.exec_cmd("~/.config/scripts/awww.sh"))
 hl.bind(main_mod .. " + SHIFT + R",   hl.dsp.exec_cmd("hyprctl reload && pkill waybar; waybar &"))
 hl.bind(main_mod .. " + SHIFT + S",   hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
 hl.bind(main_mod .. " + V",           hl.dsp.exec_cmd("cliphist list | rofi -dmenu -display-columns 2 | cliphist decode | wl-copy"))
+hl.bind("F10",                       hl.dsp.exec_cmd("pkill hyprsunset || hyprsunset -t 5000"))
 
 -- Focus
 hl.bind(main_mod .. " + H", hl.dsp.focus({ direction = "l" }))
@@ -69,5 +71,8 @@ hl.bind(main_mod .. " + 0",          hl.dsp.focus({ workspace = 10 }))
 hl.bind(main_mod .. " + SHIFT + 0",  hl.dsp.window.move({ workspace = 10 }))
 
 -- Scroll workspaces with mouse wheel
-hl.bind(main_mod .. " + TAB", hl.dsp.focus({ workspace = "e+1" }), { mouse = true, locked = true, repeating = true })
+hl.bind(main_mod .. " + TAB", hl.dsp.focus({ workspace = "e+1" }), { locked = true, repeating = true })
 hl.bind(main_mod .. " + SHIFT + TAB",   hl.dsp.focus({ workspace = "e-1" }), { mouse = true })
+
+-- Toggle dark/light theme
+hl.bind(main_mod .. " + SHIFT + T", hl.dsp.exec_cmd("~/.config/scripts/toggle-theme.sh"))
