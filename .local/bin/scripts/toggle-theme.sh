@@ -2,9 +2,9 @@
 # Toggle system dark/light theme (Rosé Pine <-> Rosé Pine Dawn)
 cfg="$HOME/.config"
 if [ "$(gsettings get org.gnome.desktop.interface color-scheme)" = "'prefer-dark'" ]; then
-    scheme=prefer-light; gtk=Rosepine-B-MB-Light; waybar=rose-pine-dawn; rofi=rose-pine-dawn; dunst=rose-pine-dawn
+    scheme=prefer-light; gtk=Rosepine-B-MB-Light; waybar=rose-pine-dawn; rofi=rose-pine-dawn; dunst=rose-pine-dawn; wlogout=rose-pine-dawn
 else
-    scheme=prefer-dark; gtk=Rosepine-B-MB-Dark; waybar=rose-pine; rofi=rose-pine; dunst=rose-pine
+    scheme=prefer-dark; gtk=Rosepine-B-MB-Dark; waybar=rose-pine; rofi=rose-pine; dunst=rose-pine; wlogout=rose-pine
 fi
 
 # GTK / portal (ghostty, browsers, libadwaita apps follow this)
@@ -29,6 +29,9 @@ hyprctl reload; pkill waybar; setsid -f waybar >/dev/null 2>&1
 
 # Rofi
 sed -i "s|^@theme \".*/rofi/themes/rose-pine[^\"]*\.rasi\"|@theme \"$HOME/.config/rofi/themes/$rofi.rasi\"|" "$cfg/rofi/config.rasi"
+
+# Wlogout (reads its style on each launch, no restart needed)
+sed -i --follow-symlinks -E "s|^@import '[^']*\.css';|@import '$wlogout.css';|" "$cfg/wlogout/style.css"
 
 # Dunst (dunstrc.d/*.conf overrides dunstrc)
 cp "$cfg/dunst/themes/$dunst.conf" "$cfg/dunst/dunstrc.d/theme.conf"

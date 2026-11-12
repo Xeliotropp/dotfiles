@@ -1,7 +1,7 @@
 @import "rose-pine.css"; 
 
 * {
-    font-family: "MesloLGSNerdFont";
+    font-family: "Iosevka NFP";
     font-size: 14px;
     min-height: 0;
     font-weight: bold;
@@ -10,7 +10,7 @@
 }
 
 window#waybar {
-    background-color: @background; /* used to be for a whole bar:  background-color: @crust; for a transparent bar just set it to 'transparent'*/
+    background-color: transparent; /* used to be for a whole bar:  background-color: @crust; for a transparent bar just set it to 'transparent'*/
     color: @text-color;
     border: none;
     border-bottom: none;
@@ -52,6 +52,11 @@ button:hover {
     background-color: @background;
     border-radius:12px;
 }
+
+/* hide the center pill when no window is open on the workspace */
+window#waybar.empty .modules-center {
+    background-color: transparent;
+}
 #workspaces button {
     padding: 0 4px;
     color: @text-color;
@@ -64,7 +69,7 @@ button:hover {
 #workspaces button.active {
     background-color: rgba(0, 0, 0, 0.3);
     border-radius: 16px;
-    color: @green;
+    color: @teal;
 }
 #workspaces button.empty {
     color: @text-color-alt;
