@@ -1,0 +1,34 @@
+@define-color rosewater #d7827e; /* rose */
+@define-color flamingo #d7827e;  /* rose */
+@define-color pink #b4637a;      /* love */
+@define-color mauve #907aa9;     /* iris */
+@define-color red #b4637a;       /* love */
+@define-color maroon #b4637a;    /* love */
+@define-color peach #ea9d34;     /* gold */
+@define-color yellow #ea9d34;    /* gold */
+@define-color green #286983;     /* pine */
+@define-color teal #56949f;      /* foam */
+@define-color sky #56949f;       /* foam */
+@define-color sapphire #286983;  /* pine */
+@define-color blue #286983;      /* pine */
+@define-color lavender #907aa9;  /* iris */
+@define-color text #575279;      /* text */
+@define-color subtext1 #797593;  /* subtle */
+@define-color subtext0 #797593;  /* subtle */
+@define-color overlay2 #797593;  /* subtle */
+@define-color overlay1 #9893a5;  /* muted */
+@define-color overlay0 #9893a5;  /* muted */
+@define-color surface2 #cecacd;  /* highlight high */
+@define-color surface1 #dfdad9;  /* highlight med */
+@define-color surface0 #f2e9e1;  /* overlay */
+@define-color base #faf4ed;      /* base */
+@define-color mantle #faf4ed;    /* base */
+@define-color crust #faf4ed;     /* base */
+
+/* Stock icons are white; use dark copies. "button#id" beats "#id" in style.css */
+button#lock      { background-image: url("icons/dawn/lock.png"); }
+button#logout    { background-image: url("icons/dawn/logout.png"); }
+button#suspend   { background-image: url("icons/dawn/suspend.png"); }
+button#hibernate { background-image: url("icons/dawn/hibernate.png"); }
+button#shutdown  { background-image: url("icons/dawn/shutdown.png"); }
+button#reboot    { background-image: url("icons/dawn/reboot.png"); }

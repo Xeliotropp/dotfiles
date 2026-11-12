@@ -45,7 +45,7 @@
     idle_threshold = 0
 
     ### Text ###
-    font = JetBrainsMono Nerd Font 9
+    font = Iosevka NFP 9
     line_height = 0
     markup = full
     format = "<b>%s</b>\n%b"

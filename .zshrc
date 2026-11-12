@@ -54,12 +54,13 @@ export TerminalEmulator="$(which alacritty)"
 export EDITOR="$(where nvim)"
 
 # ----------------------------------------------------ALIASES-----------------------------------------------------------------
-alias yayf="yay -Slq | fzf --multi --preview 'yay -Si {1}' | xargs -ro yay -S"
+# alias yayf="yay -Slq | fzf --multi --preview 'yay -Si {1}' | xargs -ro yay -S"
 alias cd="z"
 alias shutdown="shutdown -h now"
 alias ls="ls -lh --color=always --group-directories-first"
 alias mkdir="mkdir -p"
 alias sudo='doas'
+bindkey -s '^f' 'tmux-sessionizer\n'
 
 # -------------------------------------------------------PROMPT---------------------------------------------------------------
 
@@ -78,6 +79,8 @@ sdk() {
 }
 
 # -------------------------------------------------------PATHS----------------------------------------------------------------
-export PATH=/home/xeliotrop/.config/composer/vendor/bin:$PATH
+export PATH="$HOME/.config/composer/vendor/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.local/bin/userscripts:$PATH"
 
 . "$HOME/.local/bin/env"
