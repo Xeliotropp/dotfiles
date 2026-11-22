@@ -5,7 +5,7 @@ TERM_CMD="${TERMINAL:-kitty}"
 if [[ $# -eq 1 ]]; then
     selected=$1
 else
-    selected=$(find ~/Projects ~/Projects/uni ~/Projects/personal ~/Projects/work -mindepth 1 -maxdepth 1 -type d 2>/dev/null | rofi -dmenu -i -p "session")
+    selected=$(find ~/Projects ~/Projects/uni ~/Projects/personal ~/Projects/work -mindepth 1 -maxdepth 1 -type d 2>/dev/null | rofi -dmenu -dpi 1 -i -p "session")
 fi
 
 [[ -z $selected ]] && exit 0

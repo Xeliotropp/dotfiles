@@ -8,15 +8,19 @@
 
 # this script WILL NOT WORK if you don't have awww, feh (for preview) and rofi, please install them first
 
-dir="/home/$USER/wallpapers/" # wallpapers folder, change it to yours, make sure that it ends with a /
+dir="$HOME/wallpapers/" # wallpapers folder, change it to yours, make sure that it ends with a /
 cd $dir
 wallpaper="none is selected" 
 set="awww img --transition-type grow --transition-pos center --transition-duration 1.0"
 view="feh"
+theme="$HOME/.config/rofi/themes/wallpaper.rasi" # grid theme that shows image previews
 
 ########################-FUNCTION FOR SELECTING A WALLPAPER-###################
 selectpic(){
-    wallpaper=$(ls $dir | rofi -dmenu -p "select a wallpaper: ($wallpaper)")
+    wallpaper=$(
+        for f in *; do
+            [[ -f $f ]] && printf '%s\0icon\x1f%s\n' "$f" "$dir$f"
+        done | rofi -dmenu -i -show-icons -theme "$theme" -p "select a wallpaper")
 
     if [[ $wallpaper == "q" || $wallpaper == "" ]]; then
         killall feh && exit 
@@ -45,7 +49,7 @@ set_wall(){
 
 ####################-FUNCTION TO VIEW THE WALLPAPER-######################
 view_wall(){
-    $view $wallpaper &
+    $view "$wallpaper" &
     set_after_view
 }
 ###########################################################################
@@ -57,7 +61,7 @@ set_after_view(){
   if [[ $setorno == "set" ]]; then
       set_wall && killall feh
     else
-      killall feh && wch
+      killall feh; selectpic
     fi
 }
 ################################################################################################

@@ -1,0 +1,33 @@
+#!/bin/bash
+
+echo -e "Stow or restow ~/.local, ~/.config, ~/docker and ~/wallpapers? \nOptions\n[1]: It will stow for the first time\n[2]: It will restow existing items"
+read x
+
+case "$x" in
+  1) 
+    mkdir -p $HOME/docker 
+    mkdir -p $HOME/wallpapers
+    cd ~/dotfiles/.local/
+    stow -S -t ~/.local/bin bin
+    stow -S -t ~/.local/share share 
+    cd ~/dotfiles
+    stow -S -t ~/.config .config
+    stow -S -t ~/docker docker
+    stow -S -t ~/wallpapers wallpapers
+    ln -s ~/dotfiles/.zshrc ~/.zshrc
+    ln -s ~/dotfiles/.zprofile ~/.zprofile
+    ln -s ~/dotfiles/.xinitrc ~/.xinitrc
+  ;;
+  2) 
+    cd ~/dotfiles/.local/
+    stow -R -t ~/.local/bin bin
+    stow -R -t ~/.local/share share 
+    cd ~/dotfiles
+    stow -R -t ~/.config .config
+    stow -R -t ~/wallpapers wallpapers
+    stow -R -t ~/docker docker
+  ;;
+  *) echo "Unsupported option"
+  ;;
+esac
+echo "Finished!"
