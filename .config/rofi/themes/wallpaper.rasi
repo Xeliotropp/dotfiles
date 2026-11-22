@@ -1,0 +1,38 @@
+/* Wallpaper picker: grid of image thumbnails (used by ~/.local/bin/scripts/awww.sh) */
+@import "rose-pine.rasi"
+
+configuration {
+	show-icons: true;
+}
+
+window {
+	width: 30%;
+}
+
+listview {
+	columns: 1;
+	lines:   4;
+	spacing: 10px;
+	padding: 10px 0px 0px;
+	fixed-height: true;
+}
+
+element {
+	orientation: vertical;
+	padding:     8px;
+	spacing:     6px;
+	border-radius: 6px;
+	children:    [ element-icon, element-text ];
+}
+
+element-icon {
+	size:             180px;
+	horizontal-align: 0.5;
+	background-color: transparent;
+}
+
+element-text {
+	horizontal-align: 0.5;
+	background-color: transparent;
+	text-color:       inherit;
+}

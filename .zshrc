@@ -81,6 +81,9 @@ sdk() {
 # -------------------------------------------------------PATHS----------------------------------------------------------------
 export PATH="$HOME/.config/composer/vendor/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
-export PATH="$HOME/.local/bin/userscripts:$PATH"
+export PATH="$HOME/.local/bin/scripts:$PATH"
 
 . "$HOME/.local/bin/env"
+
+# Added by LM Studio CLI tool (lms)
+export PATH="$PATH:/home/xeliotrop/.lmstudio/bin"
