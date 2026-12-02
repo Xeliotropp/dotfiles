@@ -5,9 +5,9 @@
   "spacing" : 5,
   "mode" : "dock", 
   "margin" : "0px",
-  "margin-left" : 4,
-  "margin-right" : 4,
-  "margin-top": 4,
+  "margin-left" : 0,
+  "margin-right" : 0,
+  "margin-top": 0,
   "reload_style_on_change" : true,
   "modules-left": [
     "hyprland/workspaces",
@@ -17,9 +17,11 @@
   ],
   "modules-right": [
     "hyprland/language",
+    "bluetooth",
     "battery",
     "tray",
-    "clock"
+    "clock",
+    "custom/power-menu"
   ],
   "tray": {
     "icon-size": 16,
@@ -90,7 +92,7 @@
           "9": "IX",
         },
         
-        //"persistent-workspaces" : {"*": 8}
+        "persistent-workspaces" : {"*": 9}
     },
     "custom/power-menu" : {
       "format" : " ⏻ ",
@@ -98,9 +100,6 @@
       "tooltip-format" : "Power Menu",
     },
     "hyprland/window": {
-      // "class|title" so rewrites can match on the window class;
-      // waybar applies rules in sorted key order, so specific rules start with
-      // "^(" to sort before the catch-all "^[", which strips the class for anything not listed
       "format": "{class}|{title}",
       "rewrite": {
           "^(org\\.mozilla\\.)?firefox\\|.*$": "Firefox",
@@ -109,4 +108,14 @@
           "^[^|]*\\|(.*)$": "$1"
       },
     },
+    "bluetooth": {
+      "format": "󰂯",
+      "format-disabled": "󰂲",
+      "format-off": "󰂲",
+      "format-connected": "󰂱",
+      "tooltip-format": "{controller_alias}\t{controller_address}\n{num_connections} connected",
+      "tooltip-format-connected": "{device_enumerate}",
+      "tooltip-format-enumerate-connected": "{device_alias}\t{device_battery_percentage}%",
+      "on-click": "kitty -e bluetoothctl",
+    }
 }

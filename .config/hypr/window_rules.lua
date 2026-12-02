@@ -5,7 +5,7 @@ hl.config({
             size = 3,
             passes = 2,
         },
-        rounding=12,
+        rounding=0,
     },
     animations = {
         enabled = true,

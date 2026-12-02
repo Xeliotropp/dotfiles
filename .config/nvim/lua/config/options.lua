@@ -20,3 +20,5 @@ vim.diagnostic.config({
   underline = false,
   signs = true,
 })
+
+vim.o.syntax = "enable"
