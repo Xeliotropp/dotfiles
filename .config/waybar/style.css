@@ -10,7 +10,7 @@
 }
 
 window#waybar {
-    background-color: transparent; /* used to be for a whole bar:  background-color: @crust; for a transparent bar just set it to 'transparent'*/
+    background-color: @background;
     color: @text-color;
     border: none;
     border-bottom: none;
@@ -30,10 +30,9 @@ window#waybar.bottom {
 }
 
 #window {
-    margin: 4px;
-    padding-left: 2px;
-    padding-right: 2px;
-    
+    margin: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
 }
 
 button {
@@ -65,7 +64,7 @@ window#waybar.empty .modules-center {
 }
 #workspaces button {
     padding: 0 8px;
-    margin-right: 5px;
+    margin-right: 0px;
     color: @text-color;
     background-color: @background;
     border-radius: 16px;
@@ -114,7 +113,8 @@ window#waybar.empty .modules-center {
 #mode,
 #scratchpad,
 #language,
-#custom-power-menu{
+#custom-power-menu,
+#bluetooth{
   margin-top: 0px;
   margin-bottom: 0px;
   margin-left: 4px;
@@ -123,7 +123,7 @@ window#waybar.empty .modules-center {
   padding-right: 4px;
 }
 #custom-power-menu{
-  
+  background-color: @background;
   color: @red;
 }
 
