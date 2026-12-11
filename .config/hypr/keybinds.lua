@@ -45,7 +45,7 @@ hl.bind(main_mod .. " + Space",          hl.dsp.exec_cmd(menu))
 hl.bind("CTRL + SHIFT + Escape",         hl.dsp.exec_cmd("kitty btop"))
 hl.bind(main_mod .. "+ W",               hl.dsp.exec_cmd("~/.local/bin/scripts/awww.sh"))
 hl.bind(main_mod .. " + SHIFT + R",      hl.dsp.exec_cmd("hyprctl reload && pkill waybar; waybar &"))
-hl.bind(main_mod .. " + SHIFT + S",      hl.dsp.exec_cmd("hyprshot -m region --clipboard-only"))
+hl.bind(main_mod .. " + SHIFT + S",      hl.dsp.exec_cmd("hyprscreenshot"))
 hl.bind(main_mod .. " + V",              hl.dsp.exec_cmd("cliphist list | rofi -dmenu -display-columns 2 | cliphist decode | wl-copy"))
 hl.bind(main_mod .. " + I",              hl.dsp.exec_cmd("nwg-look"))
 hl.bind(main_mod .. " + SHIFT + Space",  hl.dsp.exec_cmd("~/.local/bin/scripts/tmux-sessionizer"))
@@ -77,5 +77,3 @@ hl.bind(main_mod .. " + TAB", hl.dsp.focus({ workspace = "e+1" }), { locked = tr
 hl.bind("mouse:277", hl.dsp.focus({ workspace = "e+1" }), { locked = true, repeating = true })
 hl.bind(main_mod .. " + SHIFT + TAB",   hl.dsp.focus({ workspace = "e-1" }), { mouse = true })
 
--- Toggle dark/light theme
-hl.bind(main_mod .. " + T", hl.dsp.exec_cmd("~/.local/bin/scripts/toggle-theme.sh"))

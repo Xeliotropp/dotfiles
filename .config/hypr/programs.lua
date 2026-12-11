@@ -1,6 +1,6 @@
 terminal       = "kitty"
 terminal_float = "kitty"
-fileManager    = "thunar"
+fileManager    = "kitty -e yazi"
 menu           = "rofi -show drun -dpi 1"
 browser        = "firefox"
 notes          = "obsidian"

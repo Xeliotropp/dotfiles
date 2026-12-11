@@ -1,5 +1,3 @@
-#!/bin/bash
-
 echo -e "Stow or restow ~/.local, ~/.config, ~/docker and ~/wallpapers? \nOptions\n[1]: It will stow for the first time\n[2]: It will restow existing items"
 read x
 
@@ -17,6 +15,7 @@ case "$x" in
     ln -s ~/dotfiles/.zshrc ~/.zshrc
     ln -s ~/dotfiles/.zprofile ~/.zprofile
     ln -s ~/dotfiles/.xinitrc ~/.xinitrc
+    sudo ln -s "$(readlink -f "$(command -v bash)")" /usr/local/bin/bash
   ;;
   2) 
     cd ~/dotfiles/.local/

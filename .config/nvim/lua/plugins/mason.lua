@@ -30,6 +30,8 @@ return {
           "clangd",
           "eslint",
           "jedi_language_server",
+          "bashls",
+          "jdtls"
         },
       })
     end,
