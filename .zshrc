@@ -72,7 +72,6 @@ export QT_QPA_PLATFORMTHEME=qt6ct
 export TERMINAL="$(command -v alacritty)"
 export TerminalEmulator="$TERMINAL"
 export EDITOR="$(command -v nvim)"
-eval $(thefuck --alias)
 
 # ----------------------------------------------------ALIASES-----------------------------------------------------------------
 alias yayf="yay -Slq | fzf --multi --preview 'yay -Si {1}' | xargs -ro yay -S"
