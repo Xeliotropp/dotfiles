@@ -1,7 +1,5 @@
--- Enable line numbers
 vim.opt.number = true
 
--- For relative line numbers
 vim.opt.relativenumber = true
 
 vim.opt.cursorline = true

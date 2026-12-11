@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/local/bin/bash
+
 dir="/home/$USER/wallpapers/"
 config_file="/home/$USER/dotfiles/hypr/hyprpaper.conf"
 cd "$dir" || exit

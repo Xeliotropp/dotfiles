@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/local/bin/bash
 
 #Original AUTHOR: ABDELRHMAN NILE (PIRATE)
 #github: https://github.com/AbdelrhmanNile

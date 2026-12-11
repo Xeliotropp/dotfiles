@@ -1,4 +1,5 @@
-#!/bin/bash
+#!/usr/local/bin/bash
+
 #MODIFIED FOR SWAY/WAYLAND
 #ORIGINAL AUTHOR: ABDELRHMAN NILE (PIRATE)
 #github: https://github.com/AbdelrhmanNile
