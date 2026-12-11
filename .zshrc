@@ -39,31 +39,31 @@ export KEYTIMEOUT=1
 
 # -------------------------------------------------------TOOLS--------------------------------------------------------------
 # FNM JavaScript Node version manager
-FNM_PATH="$HOME/.local/share/fnm"
-if [[ ! -x "$FNM_PATH/fnm" ]] && ! command -v fnm &>/dev/null; then
-  curl -fsSL https://fnm.vercel.app/install | bash -s -- --skip-shell
-fi
-if [[ -d "$FNM_PATH" ]]; then
-  export PATH="$FNM_PATH:$PATH"
-  eval "$(fnm env --use-on-cd --shell zsh)"
-fi
-
+# FNM_PATH="$HOME/.local/share/fnm"
+# if [[ ! -x "$FNM_PATH/fnm" ]] && ! command -v fnm &>/dev/null; then
+#   curl -fsSL https://fnm.vercel.app/install | bash -s -- --skip-shell
+# fi
+# if [[ -d "$FNM_PATH" ]]; then
+#   export PATH="$FNM_PATH:$PATH"
+#   eval "$(fnm env --use-on-cd --shell zsh)"
+# fi
+# 
 # SDKMAN Java version manager
-if [[ ! -e ~/.sdkman/bin ]]; then
-  curl -s "https://get.sdkman.io" | zsh
-fi
-export SDKMAN_DIR="$HOME/.sdkman"
-sdk() {
-  unfunction sdk
-  source "$HOME/.sdkman/bin/sdkman-init.sh"
-  sdk "$@"
-}
-
+# if [[ ! -e ~/.sdkman/bin ]]; then
+#   curl -s "https://get.sdkman.io" | zsh
+# fi
+# export SDKMAN_DIR="$HOME/.sdkman"
+# sdk() {
+#   unfunction sdk
+#   source "$HOME/.sdkman/bin/sdkman-init.sh"
+#   sdk "$@"
+# }
+# 
 # UV Python version manager
-if ! command -v uv &>/dev/null; then
-  curl -LsSf https://astral.sh/uv/install.sh | env UV_NO_MODIFY_PATH=1 sh
-fi
-[[ -f "$HOME/.local/bin/env" ]] && . "$HOME/.local/bin/env"
+# if ! command -v uv &>/dev/null; then
+#   curl -LsSf https://astral.sh/uv/install.sh | env UV_NO_MODIFY_PATH=1 sh
+# fi
+# [[ -f "$HOME/.local/bin/env" ]] && . "$HOME/.local/bin/env"
 
 # QT theme
 export QT_QPA_PLATFORMTHEME=qt6ct

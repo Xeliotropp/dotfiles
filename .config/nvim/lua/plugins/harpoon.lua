@@ -8,7 +8,7 @@ return {
 
     local map = vim.keymap.set
     map("n", "<leader>a", function() harpoon:list():add() end, { desc = "Harpoon add file" })
-    map("n", "<C-e>", function() harpoon.ui:toggle_quick_menu(harpoon:list()) end, { desc = "Harpoon menu" })
+    map("n", "<leader>e", function() harpoon.ui:toggle_quick_menu(harpoon:list()) end, { desc = "Harpoon menu" })
 
     map("n", "<leader>u", function() harpoon:list():select(2) end, { desc = "Harpoon file 1" })
     map("n", "<leader>i", function() harpoon:list():select(2) end, { desc = "Harpoon file 2" })

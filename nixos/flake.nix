@@ -2,7 +2,7 @@
 	description = "nixlarp";
 
 	inputs = {
-		nixpkgs.url="github:NixOS/nixpkgs/nixos-26.11";
+		nixpkgs.url="github:NixOS/nixpkgs/nixos-unstable";
 	};
 	outputs = {self, nixpkgs, ...}:{
 		nixosConfigurations.nixos = nixpkgs.lib.nixosSystem{
