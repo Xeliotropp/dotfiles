@@ -68,6 +68,8 @@ fi
 # QT theme
 export QT_QPA_PLATFORMTHEME=qt6ct
 
+eval "$(pay-respects zsh --alias)"
+
 # Terminal and editor
 export TERMINAL="$(command -v alacritty)"
 export TerminalEmulator="$TERMINAL"
@@ -80,6 +82,7 @@ alias shutdown="shutdown -h now"
 alias ls="ls -lh --color=always --group-directories-first"
 alias mkdir="mkdir -p"
 bindkey -s '^f' 'tmux-sessionizer\n'
+alias nix-rebuild='sudo nixos-rebuild switch --flake ~/dotfiles/nixos'
 
 # -------------------------------------------------------PROMPT---------------------------------------------------------------
 

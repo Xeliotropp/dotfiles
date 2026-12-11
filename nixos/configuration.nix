@@ -4,6 +4,8 @@
   imports =
     [ 
       ./hardware-configuration.nix
+      ./packages/system.nix
+      ./packages/user.nix
     ];
 
   boot.loader.systemd-boot.enable = true;
@@ -43,62 +45,9 @@
     description = " ";
     extraGroups = [ "networkmanager" "wheel" "docker" ];
     shell = pkgs.zsh;
-    packages = with pkgs; [
-      awww
-      bat
-      btop
-      claude-code
-      cliphist
-      discord
-      kdePackages.dolphin
-      dunst
-      fastfetch
-      firefox
-      fnm
-      gimp
-      gradle
-      kitty
-      krita
-      kdePackages.qtstyleplugin-kvantum
-      mpv
-      neovim
-      obs-studio
-      ripgrep
-      rofi
-      steam
-      stow
-      pay-respects
-      waybar
-      wl-clipboard
-      wlogout
-      quickshell
-      yazi
-      zoxide
-      zsh
-    ];
   };
 
   nixpkgs.config.allowUnfree = true;
-
-  environment.systemPackages = with pkgs; [
-     vim
-     wget
-     git
-     brightnessctl
-     cmake
-     asusctl
-     docker
-     docker-compose
-     fzf
-     gnome-keyring
-     jdk
-     openssh
-     tmux
-     tree
-     udiskie
-     unzip
-     zip
-   ];
 
   programs.zsh.enable = true;
   programs.steam.enable = true;
@@ -113,6 +62,15 @@
   services.pipewire = {
     enable = true;
     pulse.enable = true;
+  };
+
+  hardware.bluetooth = {
+    enable = true;
+    powerOnBoot = true;
+    settings.General = {
+      Experimental = true;
+      FastConnectable = true;
+    };
   };
 
   nix.settings.experimental-features = ["nix-command" "flakes"];

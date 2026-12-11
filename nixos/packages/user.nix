@@ -1,0 +1,40 @@
+{ pkgs, ... }:
+
+{
+  users.users."svetlyo".packages = with pkgs; [
+    awww
+    bat
+    btop
+    claude-code
+    cliphist
+    discord
+    kdePackages.dolphin
+    dunst
+    fastfetch
+    firefox
+    fnm
+    gimp
+    gradle
+    kitty
+    krita
+    libnotify
+    playerctl
+    pulseaudio
+    kdePackages.qtstyleplugin-kvantum
+    mpv
+    neovim
+    obs-studio
+    ripgrep
+    rofi
+    steam
+    stow
+    pay-respects
+    waybar
+    wl-clipboard
+    wlogout
+    quickshell
+    yazi
+    zoxide
+    zsh
+  ];
+}

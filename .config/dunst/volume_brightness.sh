@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
 # github https://github.com/Shringe/dunst-media-control
 
@@ -102,7 +102,7 @@ function get_album_art {
 
 # Displays a volume notification
 function show_volume_notif {
-    volume=$(get_mute)
+    volume=$(get_volume)
     get_volume_icon
 
     if [[ $show_music_in_volume_indicator == "true" ]]; then
