@@ -1,7 +1,8 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 
 {
   users.users."svetlyo".packages = with pkgs; [
+    inputs.hyprscreenshot.packages.${pkgs.system}.default
     awww
     bat
     btop
@@ -35,5 +36,6 @@
     yazi
     zoxide
     zsh
+    hyprtoolkit
   ];
 }
