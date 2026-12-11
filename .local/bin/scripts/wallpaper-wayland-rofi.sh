@@ -1,4 +1,4 @@
-#!/usr/local/bin/bash
+#!/usr/bin/env bash
 
 #MODIFIED FOR SWAY/WAYLAND
 #ORIGINAL AUTHOR: ABDELRHMAN NILE (PIRATE)

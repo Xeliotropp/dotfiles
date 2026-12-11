@@ -1,4 +1,4 @@
-#!/usr/local/bin/bash
+#!/usr/bin/env bash
 
 dir="/home/$USER/wallpapers/"
 config_file="/home/$USER/dotfiles/hypr/hyprpaper.conf"

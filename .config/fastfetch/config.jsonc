@@ -1,13 +1,16 @@
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
     "logo": {
-        "type" : "auto", // can be auto
-        "source": "~/.config/fastfetch/arch-min.txt", //TIP: use this for bulgarian flag
-        "color":{
-          "1" : "#ffffff",
-          "2" : "#00966E",
-          "3" : "#D62612",
-        },
+        "type" : "small", // can be auto
+        //"source": "~/.config/fastfetch/arch-min.txt", //TIP: use this for bulgarian flag
+        // "color":{
+        //   "1" : "#ffffff",
+        //   "2" : "#ffffff",
+        //   "3" : "#00966E",
+        //   "4" : "#D62612",
+        //   "5" : "#D62612",
+        //   "6" : "#00966E",
+        // },
         "height": 10,
          "padding": {
            "top": 2,

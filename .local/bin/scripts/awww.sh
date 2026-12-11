@@ -1,4 +1,4 @@
-#!/usr/local/bin/bash
+#!/usr/bin/env bash
 
 #Original AUTHOR: ABDELRHMAN NILE (PIRATE)
 #github: https://github.com/AbdelrhmanNile
@@ -43,7 +43,7 @@ action(){
 
 ########-FUNCTION TO SET THE SELECTED WALLPAPER, BUT IT IS NOT PERMANANT, THE CHANGE WILL BE UNDONE AFTER LOGOUT OR REBOOT-#######
 set_wall(){
-    $set $wallpaper #&& killall feh &
+    $set "$wallpaper" #&& killall feh &
 }
 ###################################################################################################################################
 

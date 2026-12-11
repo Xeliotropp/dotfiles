@@ -1,4 +1,4 @@
-#!/usr/local/bin/bash
+#!/usr/bin/env bash
 
 #AUTHOR: ABDELRHMAN NILE (PIRATE)
 #github: https://github.com/AbdelrhmanNile
