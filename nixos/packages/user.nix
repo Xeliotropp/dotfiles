@@ -12,7 +12,6 @@
     dunst
     fastfetch
     firefox
-    fnm
     gimp
     gradle
     kitty

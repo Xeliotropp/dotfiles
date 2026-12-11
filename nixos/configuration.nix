@@ -50,6 +50,7 @@
   nixpkgs.config.allowUnfree = true;
 
   programs.zsh.enable = true;
+  programs.nix-ld.enable = true; # lets Mason-downloaded binaries (lua_ls, clangd, ...) run
   programs.steam.enable = true;
   programs.hyprland.enable = true;
 

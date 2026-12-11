@@ -13,6 +13,8 @@
     fzf
     gnome-keyring
     jdk
+    nodejs
+    python3
     openssh
     tmux
     tree
