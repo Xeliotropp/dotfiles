@@ -3,14 +3,14 @@
     "logo": {
         "type" : "small", // can be auto
         //"source": "~/.config/fastfetch/arch-min.txt", //TIP: use this for bulgarian flag
-        // "color":{
-        //   "1" : "#ffffff",
-        //   "2" : "#ffffff",
-        //   "3" : "#00966E",
-        //   "4" : "#D62612",
-        //   "5" : "#D62612",
-        //   "6" : "#00966E",
-        // },
+        "color":{
+          "1" : "#ffffff",
+          "2" : "#ffffff",
+          "3" : "#00966E",
+          "4" : "#D62612",
+          "5" : "#D62612",
+          "6" : "#00966E",
+        },
         "height": 10,
          "padding": {
            "top": 2,
@@ -31,6 +31,7 @@
         { "key": "├ 󰍛 cpu:       ", "type": "cpu"},
         { "key": "├ 󰢮 gpu:       ", "type": "gpu", "format": "{1} {2}" },
         { "key": "├ 󰉉 disk:      ", "type": "disk", "folders": "/" },
+        { "key": "├ 󰉉 disk:      ", "type": "disk", "folders": "/mnt/data" },
         { "key": "├  memory:    ", "type": "memory" },
         { "key": "├  age:       ", "type": "command", "text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days" },
         { "key": "╰───────────   ", "type": "custom" },

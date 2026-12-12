@@ -22,6 +22,7 @@
     pulseaudio
     kdePackages.qtstyleplugin-kvantum
     mpv
+    vlc
     neovim
     obs-studio
     ripgrep
@@ -33,9 +34,10 @@
     wl-clipboard
     wlogout
     quickshell
+    qt6Packages.qt6ct
     yazi
     zoxide
     zsh
-    hyprtoolkit
+    hyprsunset
   ];
 }
