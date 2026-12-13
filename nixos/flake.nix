@@ -3,14 +3,6 @@
 
 	inputs = {
 		nixpkgs.url="github:NixOS/nixpkgs/nixos-unstable";
-    hyprscreenshot = {
-      url = "github:hyprwm/hyprscreenshot";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    helium = {
-      url = "github:AlvaroParker/helium-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
 
 	};
 	outputs = {self, nixpkgs, ...}@inputs: {

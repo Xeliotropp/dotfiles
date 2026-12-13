@@ -2,8 +2,6 @@
 
 {
   users.users."svetlyo".packages = with pkgs; [
-    inputs.hyprscreenshot.packages.${pkgs.system}.default
-    inputs.helium.packages.${system}.default
     awww
     bat
     btop
@@ -15,6 +13,8 @@
     firefox
     gimp
     gradle
+    hyprshot
+    hyprsunset
     kitty
     krita
     libnotify
@@ -23,10 +23,11 @@
     playerctl
     pulseaudio
     kdePackages.qtstyleplugin-kvantum
-    kdePackages.breeze-icons
     mpv
     vlc
     neovim
+    nwg-look
+    notesnook
     cargo
     rustc
     gcc
@@ -43,6 +44,5 @@
     qt6Packages.qt6ct
     zoxide
     zsh
-    hyprsunset
   ];
 }

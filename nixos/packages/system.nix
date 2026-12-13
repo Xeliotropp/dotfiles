@@ -11,7 +11,6 @@
     docker
     docker-compose
     fzf
-    gnome-keyring
     jdk
     nodejs
     python3

@@ -1,6 +1,6 @@
 terminal       = "kitty"
 terminal_float = "kitty"
-fileManager    = "kitty -e yazi"
+fileManager    = "pcmanfm-qt"
 menu           = "rofi -show drun -dpi 1"
 browser        = "firefox"
-notes          = "obsidian"
+notes          = "notesnook"
