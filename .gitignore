@@ -1,1 +1,3 @@
 docker/.env
+.local/share/krita/resourcecache.sqlite*
+.local/share/krita/*.bundle
