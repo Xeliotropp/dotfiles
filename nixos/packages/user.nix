@@ -3,13 +3,13 @@
 {
   users.users."svetlyo".packages = with pkgs; [
     inputs.hyprscreenshot.packages.${pkgs.system}.default
+    inputs.helium.packages.${system}.default
     awww
     bat
     btop
     claude-code
     cliphist
     discord
-    kdePackages.dolphin
     dunst
     fastfetch
     firefox
@@ -18,12 +18,18 @@
     kitty
     krita
     libnotify
+    lxqt.pcmanfm-qt
+    papirus-icon-theme
     playerctl
     pulseaudio
     kdePackages.qtstyleplugin-kvantum
+    kdePackages.breeze-icons
     mpv
     vlc
     neovim
+    cargo
+    rustc
+    gcc
     obs-studio
     ripgrep
     rofi
@@ -35,7 +41,6 @@
     wlogout
     quickshell
     qt6Packages.qt6ct
-    yazi
     zoxide
     zsh
     hyprsunset

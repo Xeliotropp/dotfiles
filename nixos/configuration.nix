@@ -16,6 +16,12 @@
   boot.loader.timeout = 0;
   boot.loader.systemd-boot.configurationLimit = 3;
 
+  nix.gc = {
+    automatic = true;
+    dates = "weekly";
+    options = "--delete-older-than 14d";
+  };
+
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
   networking.hostName = "nixos";

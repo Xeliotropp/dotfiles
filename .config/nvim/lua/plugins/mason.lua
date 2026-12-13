@@ -43,7 +43,8 @@ return {
       require("mason-tool-installer").setup({
         ensure_installed = {
           "black",
-          "prettier"
+          "prettier",
+          "nixfmt"
         }
       })
     end
@@ -64,6 +65,7 @@ return {
         "clangd",
         "eslint",
         "jedi_language_server",
+        "nil_ls",
       })
     end,
   },

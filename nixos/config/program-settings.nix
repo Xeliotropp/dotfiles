@@ -8,12 +8,7 @@
   programs.steam.enable = true;
   programs.hyprland.enable = true;
 
-  qt = {
-    enable = true;
-    style = "kvantum";
-  };
-
-  
+  qt.enable = true;
 
   virtualisation.docker.enable = true;
 
