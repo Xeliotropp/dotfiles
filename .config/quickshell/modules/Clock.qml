@@ -1,7 +1,9 @@
+import Quickshell
 import QtQuick
 import ".."
 
-// clock: " {%a %d},  {%R}", calendar tooltip, scroll shifts month
+// clock: " {%a %d},  {%R}", calendar tooltip, scroll shifts month,
+// click toggles the notification center
 Module {
     id: root
     pill: true
@@ -10,13 +12,39 @@ Module {
 
 
     tooltipFormat: Text.RichText
-    tooltip: calendar(monthShift, now)
+    tooltip: center.open ? "" : calendar(monthShift, now)
+    onClicked: center.open = !center.open
     onWheel: e => monthShift += e.angleDelta.y > 0 ? 1 : -1
     onExited: monthShift = 0
 
+    BarText { icon: true; text: "\uf073" }
+    BarText { text: " " + Qt.formatDateTime(root.now, "ddd dd") + ", " }
+    BarText { icon: true; text: "\uf017" }
+    BarText { text: " " + Qt.formatDateTime(root.now, "HH:mm") }
+
+    // notification bell: always shown, highlighted with a count when unread
     BarText {
-        verticalAlignment: Text.AlignVCenter
-        text: " " + Qt.formatDateTime(root.now, "ddd dd") + ",  " + Qt.formatDateTime(root.now, "HH:mm")
+        icon: true
+        text: "  \uf0f3"
+        color: Notifs.unread > 0 ? Theme.rose : Theme.textAlt
+    }
+    BarText {
+        visible: Notifs.unread > 0
+        text: " " + Notifs.unread
+        color: Theme.rose
+    }
+
+    // `qs ipc call notifications toggle` opens it on the focused monitor
+    Connections {
+        target: ShellState
+        function onToggleNotifications(screenName) {
+            if (root.QsWindow.window?.screen?.name === screenName) center.open = !center.open;
+        }
+    }
+
+    NotificationCenter {
+        id: center
+        target: root
     }
 
     Timer {

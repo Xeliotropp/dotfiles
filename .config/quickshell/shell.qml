@@ -6,4 +6,8 @@ ShellRoot {
         model: Quickshell.screens
         Bar {}
     }
+
+    NotificationPopups {}
+    SessionMenu {}
+    Osd {}
 }

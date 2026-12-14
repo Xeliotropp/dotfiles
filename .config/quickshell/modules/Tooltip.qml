@@ -23,6 +23,7 @@ PopupWindow {
         interval: 500
         onTriggered: tip.visible = true
     }
+    onTextChanged: if (text === "") { delay.stop(); visible = false; }
     onShowChanged: {
         if (show && text !== "") delay.restart();
         else { delay.stop(); visible = false; }

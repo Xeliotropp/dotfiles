@@ -18,6 +18,7 @@ Module {
 
     // 󰂯 on, 󰂲 off/disabled, 󰂱 connected
     BarText {
+        icon: true
         text: String.fromCodePoint(!root.on ? 0xF00B2 : root.connected.length > 0 ? 0xF00B1 : 0xF00AF)
     }
 

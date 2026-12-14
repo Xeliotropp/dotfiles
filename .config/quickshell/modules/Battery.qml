@@ -17,6 +17,7 @@ Module {
     onClicked: alt = !alt
 
     BarText {
+        icon: true
         font.pixelSize: 17   // <span size="13000"> = 13pt
         text: (root.alt || ["charging", "plugged", "full"].indexOf(root.status) < 0 ? root.icon
              : root.status === "full" ? "" : "") + " "

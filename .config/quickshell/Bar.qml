@@ -10,7 +10,9 @@ PanelWindow {
     screen: modelData
     readonly property var monitor: Hyprland.monitorFor(modelData)
 
-    anchors { top: true;}
+    property int padding: 8
+
+    anchors { top: true }
     implicitHeight: Theme.barHeight
     implicitWidth: Theme.barWidth
     color: "transparent"
@@ -23,21 +25,29 @@ PanelWindow {
         topRightRadius: 0
 
         RowLayout {
-            anchors { left: parent.left; top: parent.top; bottom: parent.bottom }
+            anchors {
+                left: parent.left
+                top: parent.top
+                bottom: parent.bottom
+                leftMargin: bar.padding
+            }
+            spacing: Theme.spacing
+            Workspaces { monitor: bar.monitor }
+        }
+
+        RowLayout {
+            anchors.centerIn: parent
             spacing: Theme.spacing
             Clock {}
         }
 
         RowLayout {
-            anchors { centerIn: parent }
-            spacing: Theme.spacing
-            Workspaces { monitor: bar.monitor }
-        }
-
-        
-
-        RowLayout {
-            anchors { right: parent.right; top: parent.top; bottom: parent.bottom }
+            anchors {
+                right: parent.right
+                top: parent.top
+                bottom: parent.bottom
+                rightMargin: bar.padding
+            }
             spacing: Theme.spacing
             Language {}
             BluetoothModule {}

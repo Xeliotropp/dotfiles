@@ -7,12 +7,13 @@
     btop
     claude-code
     cliphist
+    comma
     discord
-    dunst
     fastfetch
     firefox
     gimp
     gradle
+    jdt-language-server
     hyprshot
     hyprsunset
     kitty

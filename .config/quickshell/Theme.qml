@@ -16,7 +16,10 @@ Singleton {
     readonly property color backgroundShade: "#121118"
     readonly property color urgent: "#eb4d4b"
 
-    readonly property string fontFamily: "Iosevka NFP"
+    readonly property string fontFamily: "Berkeley Mono"
+    // Berkeley Mono has no Nerd Font glyphs; the fontconfig fallback is the
+    // Mono variant, which squeezes icons into one cell. Use Propo for icons.
+    readonly property string iconFont: "Iosevka NFP"
     readonly property int fontSize: 14
 
     readonly property int barHeight: 32

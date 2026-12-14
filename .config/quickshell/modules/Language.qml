@@ -11,7 +11,8 @@ Module {
     property string longName: ""
     tooltip: longName
 
-    BarText { text: String.fromCodePoint(0xF030C) + " " + root.shortName }
+    BarText { icon: true; text: String.fromCodePoint(0xF030C) }
+    BarText { text: " " + root.shortName }
 
     Process {
         id: query

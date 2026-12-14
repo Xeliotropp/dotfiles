@@ -2,11 +2,10 @@ import Quickshell
 import QtQuick
 import ".."
 
-// custom/power-menu
 Module {
     color: Theme.background
     tooltip: "Power Menu"
-    onClicked: Quickshell.execDetached(["wlogout"])
+    onClicked: ShellState.sessionOpen = !ShellState.sessionOpen
 
-    BarText { text: " ⏻ "; color: Theme.red }
+    BarText { icon: true; text: "⏻"; color: Theme.red }
 }

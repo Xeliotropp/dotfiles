@@ -31,7 +31,7 @@ return {
           "eslint",
           "jedi_language_server",
           "bashls",
-          "jdtls"
+          --"jdtls"
         },
       })
     end,
@@ -66,6 +66,7 @@ return {
         "eslint",
         "jedi_language_server",
         "nil_ls",
+        "jdtls",
       })
     end,
   },
