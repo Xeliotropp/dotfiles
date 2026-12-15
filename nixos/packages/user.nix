@@ -2,6 +2,7 @@
 
 {
   users.users."svetlyo".packages = with pkgs; [
+    android-tools
     awww
     bat
     btop
@@ -19,10 +20,10 @@
     kitty
     krita
     libnotify
-    lxqt.pcmanfm-qt
     papirus-icon-theme
     playerctl
     pulseaudio
+    kdePackages.dolphin
     kdePackages.qtstyleplugin-kvantum
     mpv
     vlc
@@ -42,7 +43,7 @@
     wl-clipboard
     wlogout
     quickshell
-    qt6Packages.qt6ct
+    kdePackages.qt6ct
     zoxide
     zsh
   ];

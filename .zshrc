@@ -86,8 +86,8 @@ alias nix-rebuild='sudo nixos-rebuild switch --flake ~/dotfiles/nixos'
 
 # -------------------------------------------------------PROMPT---------------------------------------------------------------
 
-PROMPT=$'%F{#f6c177}%d%f\n%F{#f6c177}~%f '
-print -P "%F{#eb6f92}[%*]%F{reset} Здравей, %F{#31748f}%n%F{reset}@%F{#9ccfd8}%m"
+PROMPT=$'%F{#eb6f92}[%*]%F{reset} %F{#f6c177}%d%f\n%F{#f6c177}~%f '
+print -P " Здравей, %F{#31748f}%n%F{reset}@%F{#9ccfd8}%m"
 
 # -------------------------------------------------------ZOXIDE---------------------------------------------------------------
 if ! command -v zoxide &>/dev/null; then

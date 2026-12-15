@@ -32,6 +32,7 @@
   services.asusd.enable = true;
   services.gnome.gnome-keyring.enable = true;
   services.udisks2.enable = true;
+  services.gvfs.enable = true;
   services.openssh.enable = true;
 
   fileSystems."/mnt/data" =
