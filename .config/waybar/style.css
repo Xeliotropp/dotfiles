@@ -1,7 +1,7 @@
 @import "rose-pine.css"; 
 
 * {
-    font-family: "Iosevka NFP";
+    font-family: "Berkeley Mono Variable";
     font-size: 14px;
     min-height: 0;
     font-weight: bold;
@@ -52,13 +52,11 @@ button:hover {
     border-radius: 16px;
 }
 
-/* left and right sides: each module/workspace is its own pill */
 .modules-left,
 .modules-right {
     background-color: transparent;
 }
 
-/* hide the center pill when no window is open on the workspace */
 window#waybar.empty .modules-center {
     background-color: transparent;
 }
@@ -127,17 +125,14 @@ window#waybar.empty .modules-center {
   color: @red;
 }
 
-/* If workspaces is the leftmost module, omit left margin */
 .modules-left>widget:first-child>#workspaces {
     margin-left: 0;
 }
 
-/* If workspaces is the rightmost module, omit right margin */
 .modules-right>widget:last-child>#workspaces {
     margin-right: 0;
 }
 
-/* right-side pills (kept last so it overrides the shared margin block) */
 #language,
 #battery,
 #tray,

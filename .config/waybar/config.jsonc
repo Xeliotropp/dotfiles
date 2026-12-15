@@ -12,9 +12,6 @@
   "modules-left": [
     "hyprland/workspaces",
   ],
-  "modules-center":[
-    "hyprland/window"
-  ],
   "modules-right": [
     "hyprland/language",
     "bluetooth",
@@ -28,19 +25,21 @@
     "spacing": 10,
   },
   "clock": {
-    "format": "<span> {0:%a %d},  {0:%R}</span>",
+    "format": "<span> {0:%a %d} |  {0:%R}</span>",
     "tooltip-format": "<big>{:%Y %B}</big>\n<tt><big>{calendar}</big></tt>",
     "calendar": {
             "mode": "month",
             "on-scroll": 1,
             "format": {
-                "months":"<span><b>{}</b></span>",
+                "months":"<span color='#94e2d5'><b><u>{}</u></b></span>",
                 "days":"<span>{}</span>",
                 "weeks":"<span><b>W{}</b></span>",
-                "weekdays":"<span><b>{}</b></span>",
-                "today":"<span><b>{}</b></span>"
+                "weekdays":"<span color = '#a6e3a1'><b>{}</b></span>",
+                "today":"<span color='#f38ba8'><b>{}</b></span>"
             }
-        },
+    },
+
+    "on-click" : "qs ipc call notifications toggle",
   },
   "hyprland/language": {
     "format": "󰌌 {short}",
@@ -57,7 +56,6 @@
     "format-charging": "<span size='13000'> </span>{capacity}%",
     "format-plugged": "<span size='13000'> </span>{capacity}%",
     "format-alt": "<span size='13000'>{icon} </span> {time}",
-    "format-full": "<span size='13000'> </span>{capacity}%",
     "format-icons": ["", "", "", "", ""],
     "tooltip-format": "{time}",
   },
@@ -75,38 +73,29 @@
   },
   "hyprland/workspaces": {
         "format": " {icon} ",
-        // "format-icons":{
-        //     "default" : "󰧞",
-        //     "active" : "",
-        //     "empty" : ""
-        // },
-        "format-icons": {
-          "1": "I",
-          "2": "II",
-          "3": "III",
-          "4": "IV",
-          "5": "V",
-          "6": "VI",
-          "7": "VII",
-          "8": "VIII",
-          "9": "IX",
+        "format-icons":{
+            "default" : "󰧞",
+            "active" : "",
+            "empty" : ""
         },
+        // "format-icons": {
+        //   "1": "I",
+        //   "2": "II",
+        //   "3": "III",
+        //   "4": "IV",
+        //   "5": "V",
+        //   "6": "VI",
+        //   "7": "VII",
+        //   "8": "VIII",
+        //   "9": "IX",
+        // },
         
-        "persistent-workspaces" : {"*": 9}
+        "persistent-workspaces" : {"*": 5}
     },
     "custom/power-menu" : {
       "format" : " ⏻ ",
-      "on-click" : "wlogout",
+      "on-click" : "qs ipc call session toggle",
       "tooltip-format" : "Power Menu",
-    },
-    "hyprland/window": {
-      "format": "{class}|{title}",
-      "rewrite": {
-          "^(org\\.mozilla\\.)?firefox\\|.*$": "Firefox",
-          "^(thunar)\\|.*$": "Thunar",
-          "^(kitty)\\|.*$": "terminal",
-          "^[^|]*\\|(.*)$": "$1"
-      },
     },
     "bluetooth": {
       "format": "󰂯",

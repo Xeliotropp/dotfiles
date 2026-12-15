@@ -2,6 +2,7 @@
 
 {
   users.users."svetlyo".packages = with pkgs; [
+    atlauncher
     android-tools
     awww
     bat
@@ -13,16 +14,11 @@
     fastfetch
     firefox
     gimp
-    gradle
-    jdt-language-server
     hyprshot
     hyprsunset
     kitty
     krita
-    libnotify
     papirus-icon-theme
-    playerctl
-    pulseaudio
     kdePackages.dolphin
     kdePackages.qtstyleplugin-kvantum
     mpv
@@ -30,11 +26,7 @@
     neovim
     nwg-look
     notesnook
-    cargo
-    rustc
-    gcc
     obs-studio
-    ripgrep
     rofi
     steam
     stow

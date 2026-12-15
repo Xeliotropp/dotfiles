@@ -89,8 +89,8 @@ Scope {
 
         PanelWindow {
             screen: Quickshell.screens.find(s => s.name === Hyprland.focusedMonitor?.name) ?? Quickshell.screens[0]
-            anchors.top: true
-            margins.top: 12
+            anchors { top: true; right: true }
+            margins { top: 4; right: 4 }   // matches hyprland gaps_out
             exclusionMode: ExclusionMode.Normal   // sits just below the bar
             WlrLayershell.layer: WlrLayer.Overlay
             WlrLayershell.namespace: "quickshell-osd"
@@ -101,7 +101,7 @@ Scope {
 
             Rectangle {
                 anchors.fill: parent
-                radius: height / 2
+                radius: Theme.rounding
                 color: Theme.background
                 border.width: 1
                 border.color: Theme.textAlt

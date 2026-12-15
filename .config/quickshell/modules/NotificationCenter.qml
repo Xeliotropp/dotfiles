@@ -1,19 +1,31 @@
 import Quickshell
+import Quickshell.Wayland
 import QtQuick
 import QtQuick.Layouts
 import ".."
 
-// Drop-down under the clock with the 3 most recent notifications.
-PopupWindow {
+// Notification center: top-right panel with the 3 most recent notifications.
+// Toggled with `qs ipc call notifications toggle` (opens on the focused monitor).
+PanelWindow {
     id: center
-    required property Item target
     property int shown: 3
     property bool open: false
     onOpenChanged: Notifs.centerOpen = open
 
-    anchor.item: target
-    anchor.rect.x: (target.width - width) / 2
-    anchor.rect.y: target.height + 6
+    Connections {
+        target: ShellState
+        function onToggleNotifications(screenName) {
+            if (!center.open)
+                center.screen = Quickshell.screens.find(s => s.name === screenName) ?? Quickshell.screens[0];
+            center.open = !center.open;
+        }
+    }
+
+    anchors { top: true; right: true }
+    margins { top: 4; right: 4 }  // matches hyprland gaps_out
+    exclusionMode: ExclusionMode.Normal
+    WlrLayershell.layer: WlrLayer.Overlay
+    WlrLayershell.namespace: "quickshell-notification-center"
     implicitWidth: 400
     implicitHeight: content.implicitHeight + 24
     color: "transparent"
@@ -31,7 +43,7 @@ PopupWindow {
         color: Theme.background
         border.color: Theme.textAlt
         border.width: 1
-        radius: 10
+        radius: Theme.rounding
 
         HoverHandler { id: panelHover }
 

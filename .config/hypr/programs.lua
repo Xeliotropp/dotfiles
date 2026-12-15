@@ -1,6 +1,6 @@
 terminal       = "kitty"
 terminal_float = "kitty"
-fileManager    = "pcmanfm-qt"
+fileManager    = "dolphin"
 menu           = "rofi -show drun -dpi 1"
 browser        = "firefox"
 notes          = "notesnook"

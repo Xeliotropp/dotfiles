@@ -22,6 +22,9 @@ Singleton {
     readonly property string iconFont: "Iosevka NFP"
     readonly property int fontSize: 14
 
+    // matches hyprland's window rounding
+    readonly property int rounding: 8
+
     readonly property int barHeight: 32
     readonly property int barWidth: 1024;
     readonly property int spacing: 8

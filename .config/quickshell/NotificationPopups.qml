@@ -12,7 +12,7 @@ PanelWindow {
     visible: Notifs.popups.length > 0 && !Notifs.centerOpen
 
     anchors { top: true; right: true }
-    margins { top: 8; right: 8 }
+    margins { top: 4; right: 4 }  // matches hyprland gaps_out
     exclusionMode: ExclusionMode.Normal
     WlrLayershell.layer: WlrLayer.Overlay
     WlrLayershell.namespace: "quickshell-notifications"
