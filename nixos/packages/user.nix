@@ -11,6 +11,7 @@
     cliphist
     comma
     discord
+    dunst
     fastfetch
     firefox
     gimp
@@ -36,7 +37,6 @@
     waybar
     wl-clipboard
     wlogout
-    quickshell
     kdePackages.qt6ct
     zoxide
     zsh

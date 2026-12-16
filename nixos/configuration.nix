@@ -1,26 +1,12 @@
 { config, pkgs, ... }:
 
 {
-  imports =
-    [ 
-      ./hardware-configuration.nix
-      ./packages/system.nix
-      ./packages/user.nix
-      ./config/program-settings.nix
-      ./config/hardware-and-services.nix
-      ./config/fonts.nix
-    ];
+  imports = [./imports.nix];
 
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
   boot.loader.timeout = 0;
   boot.loader.systemd-boot.configurationLimit = 3;
-
-  nix.gc = {
-    automatic = true;
-    dates = "weekly";
-    options = "--delete-older-than 14d";
-  };
 
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
@@ -43,7 +29,6 @@
     shell = pkgs.zsh;
   };
 
-  nix.settings.experimental-features = ["nix-command" "flakes"];
   system.stateVersion = "26.11";
 
 }
