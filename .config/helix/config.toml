@@ -1,0 +1,31 @@
+theme = "rose_pine"
+
+[keys.normal]
+tab = ":buffer-next"
+S-tab = ":buffer-previous"
+C-h = "jump_view_left"
+C-j = "jump_view_down"
+C-k = "jump_view_up"
+C-l = "jump_view_right"
+C-f = "file_explorer"
+
+[keys.normal.space]
+K = "hover"
+q = ":buffer-close"
+r = { n = "rename_symbol" }
+c = { a = "code_action" }
+a = { q = ":quit-all!" }
+o = { q = ":buffer-close-others" }
+v = { v = ":vsplit" }
+h = { h = ":hsplit" }
+f = { f = ":format" }
+w = { w = ":write-all", q = ":write-quit-all!" }
+p = { f = "file_picker", s = "global_search" }
+g = { f = "file_picker", c = "changed_file_picker" }
+
+[keys.normal.g]
+d = "goto_definition"
+D = "goto_declaration"
+
+[editor.inline-diagnostics]
+cursor-line = "hint"

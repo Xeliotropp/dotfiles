@@ -1,4 +1,4 @@
-{ pkgs, inputs, ... }:
+{ pkgs, ... }:
 
 {
   users.users."svetlyo".packages = with pkgs; [
@@ -14,6 +14,7 @@
     fastfetch
     firefox
     gimp
+    helix
     hyprshot
     hyprsunset
     kitty
@@ -30,6 +31,7 @@
     rofi
     steam
     stow
+    tree-sitter
     pay-respects
     waybar
     wl-clipboard

@@ -6,6 +6,8 @@ return {
   {
     "rose-pine/neovim",
     name = "rose-pine",
+    lazy = false,
+    priority = 1000,
     config = function()
       vim.cmd("colorscheme rose-pine")
       enable_transparency()
@@ -14,7 +16,7 @@ return {
   {
     "catppuccin/nvim",
     name = "catppuccin",
-    lazy = false,
+    lazy = true, -- not the active scheme; loads on :colorscheme catppuccin
     config = function()
       require("catppuccin").setup({
         flavour = "macchiato",
@@ -23,6 +25,7 @@ return {
   },
   {
     'nvim-lualine/lualine.nvim',
+    event = "VeryLazy",
     dependencies = { 'nvim-tree/nvim-web-devicons' },
     config = function()
       require('lualine').setup {

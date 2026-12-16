@@ -1,6 +1,7 @@
 return {
   {
     "mason-org/mason.nvim",
+    cmd = { "Mason", "MasonInstall", "MasonUpdate", "MasonLog" },
     config = function()
       require("mason").setup({
         ui = {
@@ -15,7 +16,7 @@ return {
   },
   {
     "mason-org/mason-lspconfig.nvim",
-    opts = {},
+    event = "VeryLazy",
     dependencies = {
       { "mason-org/mason.nvim", opts = {} },
       "neovim/nvim-lspconfig",
@@ -38,6 +39,7 @@ return {
   },
   {
     "WhoIsSethDaniel/mason-tool-installer.nvim",
+    event = "VeryLazy",
     dependencies = { "mason-org/mason.nvim" },
     config = function()
       require("mason-tool-installer").setup({
@@ -51,7 +53,8 @@ return {
   },
   {
     "neovim/nvim-lspconfig",
-    lazy = false,
+    event = { "BufReadPre", "BufNewFile" },
+    dependencies = { "hrsh7th/cmp-nvim-lsp", "mason-org/mason.nvim" },
     config = function()
       local capabilities = require("cmp_nvim_lsp").default_capabilities()
 

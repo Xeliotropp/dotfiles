@@ -265,9 +265,6 @@ return {
       bookmarks = {
         persist = false,
       },
-      experimental = {
-        session_restore_nvim = true
-      },
       log = {
         enable = false,
         truncate = false,
