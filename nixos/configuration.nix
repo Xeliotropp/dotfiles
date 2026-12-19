@@ -26,7 +26,7 @@
     isNormalUser = true;
     description = " ";
     extraGroups = [ "networkmanager" "wheel" "docker" ];
-    shell = pkgs.zsh;
+    shell = pkgs.fish;
   };
 
   system.stateVersion = "26.11";
