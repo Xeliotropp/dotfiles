@@ -16,4 +16,10 @@ if status is-interactive
     zoxide init fish --cmd cd | source
 end
 
+if status is-login
+    if test -z "$WAYLAND_DISPLAY"; and test "$XDG_VTNR" = 1
+        exec start-hyprland
+    end
+end
+
 function fish_mode_prompt; end

@@ -12,6 +12,7 @@
     comma
     discord
     dunst
+    euro-office-desktopeditors
     fastfetch
     firefox
     fish
