@@ -9,7 +9,6 @@ vim.opt.shiftwidth = 2
 vim.opt.expandtab = true
 vim.opt.hlsearch = false
 vim.opt.incsearch = true
--- deferred: clipboard provider detection (wl-copy) is slow at startup
 vim.schedule(function() vim.opt.clipboard = "unnamedplus" end)
 vim.opt.updatetime = 250
 vim.g.netrw_banner = 0

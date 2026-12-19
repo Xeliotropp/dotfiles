@@ -2,34 +2,37 @@
 
 {
   environment.systemPackages = with pkgs; [
-    at
-    vim
-    wget
-    git
-    brightnessctl
-    cmake
-    cargo
-    rustc
-    gcc
     asusctl
+    at
+    brightnessctl
+    cargo
+    cmake
     docker
     docker-compose
     fzf
-    jdk
+    gcc
+    git
     gradle
+    jdk
     jdt-language-server
+    nil
+    neovim
+    libnotify
     nodejs
-    python3
     openssh
+    pay-respects
+    playerctl
+    pulseaudio
+    python3
     ripgrep
+    rustc
     tmux
     tree
     udiskie
     unzip
-    zip
-    playerctl
-    pulseaudio
-    libnotify
+    vim
+    wget
     yazi
+    zip
   ];
 }

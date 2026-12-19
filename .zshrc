@@ -71,12 +71,13 @@ export QT_QPA_PLATFORMTHEME=qt6ct
 eval "$(pay-respects zsh --alias)"
 
 # Terminal and editor
-export TERMINAL="$(command -v alacritty)"
+export TERMINAL="$(command -v kitty)"
 export TerminalEmulator="$TERMINAL"
 export EDITOR="$(command -v nvim)"
 
 # ----------------------------------------------------ALIASES-----------------------------------------------------------------
 alias yayf="yay -Slq | fzf --multi --preview 'yay -Si {1}' | xargs -ro yay -S"
+alias ns="nix-search-tv print | fzf --preview 'nix-search-tv preview {}' --scheme history"
 alias cd="z"
 alias shutdown="shutdown -h now"
 alias ls="ls -lh --color=always --group-directories-first"

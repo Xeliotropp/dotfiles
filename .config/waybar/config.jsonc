@@ -28,7 +28,7 @@
     "spacing": 10,
   },
   "clock": {
-    "format": "<span> {0:%a %d} |  {0:%R}</span>",
+    "format": "<span>  {0:%a %d} |   {0:%R}</span>",
     "tooltip-format" : "<big>{:%Y %B}</big>\n<tt><big>{calendar}</big></tt>",
     "on-click-right" : "dunstctl history-pop",
     "calendar": {

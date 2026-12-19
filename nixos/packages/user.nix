@@ -2,8 +2,8 @@
 
 {
   users.users."svetlyo".packages = with pkgs; [
-    atlauncher
     android-tools
+    atlauncher
     awww
     bat
     btop
@@ -14,30 +14,29 @@
     dunst
     fastfetch
     firefox
+    fish
     gimp
-    helix
     hyprshot
     hyprsunset
+    kdePackages.dolphin
+    kdePackages.qt6ct
+    kdePackages.qtstyleplugin-kvantum
     kitty
     krita
-    papirus-icon-theme
-    kdePackages.dolphin
-    kdePackages.qtstyleplugin-kvantum
     mpv
-    vlc
-    neovim
-    nwg-look
     notesnook
+    nix-search-tv
+    nwg-look
     obs-studio
+    papirus-icon-theme
     rofi
     steam
     stow
     tree-sitter
-    pay-respects
+    vlc
     waybar
     wl-clipboard
     wlogout
-    kdePackages.qt6ct
     zoxide
     zsh
   ];

@@ -1,0 +1,5 @@
+require("config.keybindings.harpoon-keys")
+require("config.keybindings.lsp-keys")
+require("config.keybindings.telescope-keys")
+require("config.keybindings.window-keys")
+require("config.keybindings.misc")

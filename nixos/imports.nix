@@ -9,5 +9,5 @@
     ./config/hardware-and-services.nix
     ./config/fonts.nix
     ./config/nix.nix
-  ]
+  ];
 }

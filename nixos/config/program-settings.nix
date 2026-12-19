@@ -12,6 +12,11 @@
   # polkit agent as a systemd user service (binary lives in libexec, not on PATH)
   systemd.packages = [ pkgs.hyprpolkitagent ];
 
+  services.xserver = {
+    enable = true;
+    desktopManager.lxqt.enable = true;
+    displayManager.startx.enable = true;
+  };
   qt.enable = true;
 
   virtualisation.docker.enable = true;
