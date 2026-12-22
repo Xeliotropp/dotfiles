@@ -2,29 +2,33 @@
 
 {
   imports = [./imports.nix];
-
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
-  boot.loader.timeout = 0;
-  boot.loader.systemd-boot.configurationLimit = 3;
-
-  boot.kernelPackages = pkgs.linuxPackages_latest;
-
-  networking.hostName = "nixos";
-
-  networking.networkmanager.enable = true;
-
+  
   time.timeZone = "Europe/Sofia";
 
-  i18n.defaultLocale = "en_US.UTF-8";
+  boot = {
+    kernelPackages = pkgs.linuxPackages_latest;
+    loader = {
+      timeout = 0;
+      efi.canTouchEfiVariables = true;
+      systemd-boot = {
+        enable = true;
+        configurationLimit = 3;
+      };
+    };
+  };
 
-  i18n.extraLocaleSettings = {
-    LC_TIME = "en_GB.UTF-8";
+  networking ={
+    hostName = "nixos";
+    networkmanager.enable = true;
+  };
+
+  i18n = {
+    defaultLocale = "en_US.UTF-8";
+    extraLocaleSettings.LC_TIME = "en_GB.UTF-8";
   };
 
   users.users."svetlyo" = {
     isNormalUser = true;
-    description = " ";
     extraGroups = [ "networkmanager" "wheel" "docker" ];
     shell = pkgs.fish;
   };

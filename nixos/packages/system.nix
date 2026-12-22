@@ -7,6 +7,8 @@
     brightnessctl
     cargo
     cmake
+    dotnet-sdk_10
+    roslyn-ls
     docker
     docker-compose
     fzf

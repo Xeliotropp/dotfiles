@@ -8,6 +8,7 @@
   programs.steam.enable = true;
   programs.hyprland.enable = true;
   programs.seahorse.enable = true;
+  programs.devenv.enable = true;
 
   systemd.packages = [ pkgs.hyprpolkitagent ];
 

@@ -10,9 +10,9 @@
     claude-code
     cliphist
     comma
+    devenv
     discord
     dunst
-    euro-office-desktopeditors
     fastfetch
     firefox
     fish
@@ -29,6 +29,7 @@
     nix-search-tv
     nwg-look
     obs-studio
+    onlyoffice-desktopeditors
     papirus-icon-theme
     rofi
     steam

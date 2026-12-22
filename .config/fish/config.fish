@@ -3,8 +3,9 @@ if status is-interactive
 
     alias ns="nix-search-tv print | fzf --preview 'nix-search-tv preview {}' --scheme history"
     alias cdnix="cd dotfiles && nvim nixos"
-    alias cdbar="cd dotfiles/.config && nvim waybar"
-    alias cdhypr="cd dotfiles/.config && nvim hypr"
+    alias cdvim="cd ~/dotfiles/.config && nvim nvim"
+    alias cdbar="cd ~/dotfiles/.config && nvim waybar"
+    alias cdhypr="cd ~/dotfiles/.config && nvim hypr"
     alias shutdown="shutdown -h now"
     alias ls="ls -lh --color=always --group-directories-first"
     alias mkdir="mkdir -p"

@@ -24,14 +24,16 @@ return {
     config = function()
       require("mason-lspconfig").setup({
         ensure_installed = {
-          "lua_ls",
-          "rust_analyzer",
           "ts_ls",
           "html",
+          "lua_ls",
+          "rust_analyzer",
           "clangd",
           "eslint",
           "jedi_language_server",
+          "nil_ls",
           "bashls",
+          -- "roslyn_ls",
           --"jdtls"
         },
       })
@@ -46,7 +48,8 @@ return {
         ensure_installed = {
           "black",
           "prettier",
-          "nixfmt"
+          "nixfmt",
+          "csharpier",
         }
       })
     end
@@ -65,11 +68,14 @@ return {
         "ts_ls",
         "html",
         "lua_ls",
+        "rust_analyzer",
         "clangd",
         "eslint",
         "jedi_language_server",
         "nil_ls",
+        "bashls",
         "jdtls",
+        "roslyn_ls",
       })
     end,
   },

@@ -14,16 +14,6 @@ return {
     end
   },
   {
-    "catppuccin/nvim",
-    name = "catppuccin",
-    lazy = true, -- not the active scheme; loads on :colorscheme catppuccin
-    config = function()
-      require("catppuccin").setup({
-        flavour = "macchiato",
-      })
-    end,
-  },
-  {
     'nvim-lualine/lualine.nvim',
     event = "VeryLazy",
     dependencies = { 'nvim-tree/nvim-web-devicons' },
