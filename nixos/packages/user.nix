@@ -2,6 +2,7 @@
 
 {
   users.users."svetlyo".packages = with pkgs; [
+    alacritty
     android-tools
     atlauncher
     awww
